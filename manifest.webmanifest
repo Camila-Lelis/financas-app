@@ -1,7 +1,7 @@
 {
-  "name": "Finanças — Lelis & Polly",
-  "short_name": "Finanças",
-  "description": "Controle de gastos do casal",
+  "name": "Lelis & Polly & Kiara & Berê",
+  "short_name": "Família",
+  "description": "Finanças e calendário da família",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
